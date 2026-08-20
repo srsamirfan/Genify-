@@ -1,0 +1,172 @@
+/* Main:#009782 <- Button, Logo, Header
+Dark:#007A6A <- Hover effect
+Light:#E6F7F5 <- Background section
+Accent:#FFB800 <- Viral, Warning, Highlight
+Text Dark: #0F1F1E <- Dark mode bg
+Text Light:#FFFFFF <- Dark mode text */
+/*---------------------------------*/
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  background: #E6F7F5;
+  font-family: Arial, sans-serif;
+}
+
+.top{
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  position: relative;
+}
+
+.top h2{
+  color: #009782;
+  font-size: 28px;
+}
+
+.top .menu-btn{
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #009782;
+  padding: 5px;
+}
+.top .menu-btn:hover{
+  color: #007A6A;
+}
+
+/* Menu Dropdown with Animation */
+.menu{
+  position: absolute;
+  top: 60px;
+  right: 15px;
+  background: #FFFFFF;
+  border: 2px solid #009782;
+  border-radius: 10px;
+  padding: 10px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  width: 200px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  animation: slideDown 0.3s ease;
+  z-index: 999;
+}
+.menu.show{
+  display: flex;
+}
+@keyframes slideDown{
+  from{ opacity: 0; transform: translateY(-10px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+.menu a{
+  color: #009782;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+.menu a:hover{
+  background: #E6F7F5;
+  color: #007A6A;
+}
+
+.top input{
+  margin: 15px 0 0 0;
+  padding: 12px 20px;
+  border-radius: 40px;
+  border: 2px solid #009782;
+  background: #FFFFFF;
+  width: 100%;
+  outline: none;
+  font-size: 16px;
+}
+.top input:focus{
+  border-color: #007A6A;
+}
+
+/* tools - grid */
+.tool-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  padding: 12px;
+  background: #E6F7F5;
+}
+
+.tool-card{
+  background: #FFFFFF;
+  border: 1px solid #009782;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  height: 95px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.2s;
+}
+.tool-card:hover{
+  border-color: #007A6A;
+  transform: translateY(-2px);
+}
+.tool-card.hide{ display: none; } /* search er jonno */
+
+/* Blue highlight off */
+.tool-card:focus, .tool-card:active, .tool-card * {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card-top h3{
+  color: #009782;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+.card-top p{
+  color: #0F1F1E;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.card-bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.try-btn{
+  color: #009782;
+  font-weight: 600;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.stats{
+  display: flex;
+  gap: 10px;
+}
+.stats span{
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: #0F1F1E;
+  font-weight: 500;
+}
+
+.fav{ cursor: pointer; display: flex; align-items: center; gap: 3px; }
+.fav svg{ fill: #FFB800; transition: 0.2s; }
+.fav.active svg{ fill: #FF0000; } /* click korle red */

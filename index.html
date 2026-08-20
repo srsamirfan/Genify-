@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genify.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <h2>Genify.</h2>
+  
+  <!--Menu button-->
+  <button class="menu-btn" onclick="toggleMenu()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <line x1="3" y1="12" x2="21" y2="12" />
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <line x1="3" y1="18" x2="21" y2="18" />
+    </svg>
+  </button>
+
+  <!--Menu 4 ta button-->
+  <div class="menu" id="menu">
+    <a href="/index.html">Home</a>
+    <a href="#">Favourite</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!--search button-->
+  <input type="search" name="src" id="src" placeholder="Search tools...">
+</div>
+
+<!--tool grid-->
+<div class="tool-grid" id="toolGrid">
+  <!-- JS diye 40 ta card load hobe -->
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
